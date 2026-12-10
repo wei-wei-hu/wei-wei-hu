@@ -13,13 +13,13 @@
 
 <p align="center">Tap any tile below to explore my work.</p>
 
-<img src="./assets/head-expertise.png" alt="Core Expertise" width="100%">
+<img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
 
 <img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
-<img src="./assets/head-my-work.png" alt="My Work" width="100%">
+<img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
 
-<img src="./assets/bar-01.png" alt="01 Build AI fluency & adoption" width="100%">
+<img src="./assets/bar-01-build-ai-fluency-and-adoption.png" alt="01 Build AI fluency & adoption" width="100%">
 
 <p align="center">
   <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="24%">
@@ -43,21 +43,28 @@
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/"><img src="./assets/tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="24%"></a>
 </p>
 
-<img src="./assets/bar-02.png" alt="02 Preserve knowledge & expertise" width="100%">
+<img src="./assets/bar-02-turn-data-into-decisions.png" alt="02 Turn data into decisions" width="100%">
+
+<p align="center">
+  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="24%"></a>
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="24%"></a>
+</p>
+
+<img src="./assets/bar-03-preserve-knowledge-and-expertise.png" alt="03 Preserve knowledge & expertise" width="100%">
 
 <p align="center">
   <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="24%">
   <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="24%">
 </p>
 
-<img src="./assets/bar-03.png" alt="03 Transform business workflows" width="100%">
+<img src="./assets/bar-04-transform-business-workflows.png" alt="04 Transform business workflows" width="100%">
 
 <p align="center">
   <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="24%">
   <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="24%">
 </p>
 
-<img src="./assets/bar-04.png" alt="04 Measure transformation success" width="100%">
+<img src="./assets/bar-05-measure-transformation-success.png" alt="05 Measure transformation success" width="100%">
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="24%"></a>
@@ -65,13 +72,11 @@
   <img src="./assets/tile-ai-operating-kit.png" alt="AI Operating Kit: A recurring review of portfolio, results, and decisions" width="24%">
 </p>
 
-<img src="./assets/bar-05.png" alt="05 Lead transformation & operations" width="100%">
+<img src="./assets/bar-06-lead-transformation-and-operations.png" alt="06 Lead transformation & operations" width="100%">
 
 <p align="center">
   <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="24%">
   <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="24%">
-  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on analytics and AI" width="24%"></a>
-  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on big-data strategy and business priorities" width="24%"></a>
 </p>
 
 <img src="./assets/head-create.png" alt="Things I Create" width="100%">
@@ -82,7 +87,7 @@
   <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
 </p>
 
-<img src="./assets/head-thought-leadership.png" alt="Thought Leadership and Industry Presence" width="100%">
+<img src="./assets/head-thought-leadership-2.png" alt="Thought Leadership and Industry Presence" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
@@ -95,7 +100,7 @@
   <a href="https://weiweihu.carrd.co/"><img src="./assets/tile-website.png" alt="Website: My professional portfolio" width="24%"></a>
 </p>
 
-<img src="./assets/head-connect.png" alt="Connect with Me" width="100%">
+<img src="./assets/head-connect-2.png" alt="Connect with Me" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
