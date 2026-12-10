@@ -13,6 +13,10 @@
 
 <p align="center">I also chair a 3,000-member data science community. Tap any tile below to explore my work.</p>
 
+<img src="./assets/bar-expertise.png" alt="Core Expertise" width="100%">
+
+<img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
+
 <img src="./assets/bar-my-work.png" alt="My Work" width="100%">
 
 <img src="./assets/bar-01.png" alt="01 Build AI fluency & adoption" width="100%">
