@@ -13,11 +13,11 @@
 
 <p align="center">Tap any tile below to explore my work.</p>
 
-<img src="./assets/bar-expertise.png" alt="Core Expertise" width="100%">
+<img src="./assets/head-expertise.png" alt="Core Expertise" width="100%">
 
 <img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
-<img src="./assets/bar-my-work.png" alt="My Work" width="100%">
+<img src="./assets/head-my-work.png" alt="My Work" width="100%">
 
 <img src="./assets/bar-01.png" alt="01 Build AI fluency & adoption" width="100%">
 
@@ -74,7 +74,7 @@
   <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on big-data strategy and business priorities" width="24%"></a>
 </p>
 
-<img src="./assets/bar-create.png" alt="Things I Create" width="100%">
+<img src="./assets/head-create.png" alt="Things I Create" width="100%">
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="24%"></a>
@@ -82,7 +82,7 @@
   <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
 </p>
 
-<img src="./assets/bar-write.png" alt="Thought Leadership and Industry Presence" width="100%">
+<img src="./assets/head-thought-leadership.png" alt="Thought Leadership and Industry Presence" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
@@ -95,7 +95,7 @@
   <a href="https://weiweihu.carrd.co/"><img src="./assets/tile-website.png" alt="Website: My professional portfolio" width="24%"></a>
 </p>
 
-<img src="./assets/bar-connect.png" alt="Connect with Me" width="100%">
+<img src="./assets/head-connect.png" alt="Connect with Me" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
