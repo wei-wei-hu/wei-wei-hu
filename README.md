@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Strategy and transformation leader. I turn AI and data into better decisions, simplified workflows, and measurable business value." width="100%">
+  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. I lead AI transformation. I'm an AI transformation leader, business strategist, and book author who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents." width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/link-geo-book.png" alt="GEO Book" height="36"></a>
 </p>
 
-I lead enterprise AI transformation, work across data and operations, and chair a 3,000-member data science community. Tap any tile to explore.
+<p align="center">I also chair a 3,000-member data science community. Tap any tile below to explore my work.</p>
 
 <img src="./assets/bar-my-work.png" alt="My Work" width="100%">
 
