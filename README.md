@@ -100,7 +100,7 @@
   <a href="https://weiweihu.carrd.co/"><img src="./assets/tile-website.png" alt="Website: My professional portfolio" width="24%"></a>
 </p>
 
-<img src="./assets/head-connect-2.png" alt="Connect with Me" width="100%">
+<img src="./assets/head-connect-3.png" alt="Connect with Me" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
