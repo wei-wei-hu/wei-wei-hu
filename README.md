@@ -35,6 +35,14 @@
   <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="24%"></a>
 </p>
 
+<p align="center"><b>AI Learning Hub</b>: learn AI and agents from the experts · <a href="https://wei-wei-hu.github.io/ai-learning-hub/">open the hub</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">GitHub repository</a></p>
+
+<p align="center">
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./assets/tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/"><img src="./assets/tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/"><img src="./assets/tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="24%"></a>
+</p>
+
 <img src="./assets/bar-02.png" alt="02 Preserve knowledge & expertise" width="100%">
 
 <p align="center">
