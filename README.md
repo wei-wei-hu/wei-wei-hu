@@ -1,110 +1,97 @@
 <p align="center">
-  <img src="./assets/banner-v2.svg" alt="Weiwei Hu — Strategy &amp; Transformation Leader. Turning AI into better decisions, simplified workflows, and measurable business value." width="100%">
+  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. Strategy and transformation leader turning AI into better decisions, simplified workflows, and measurable business value." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/weiweihu/">LinkedIn</a> ·
-  <a href="https://weiweihu.carrd.co/">Website</a> ·
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432">Afterglimpse</a> ·
-  <a href="https://behindprompt.substack.com/">Substack</a> ·
-  <a href="https://wei-wei-hu.github.io/ai-hub/">AI Hub</a> ·
-  <a href="https://www.amazon.com/dp/B0FX2B9WH4">GEO Book</a>
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
+  <a href="https://weiweihu.carrd.co/"><img src="./assets/link-website.png" alt="Website" height="36"></a>
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/link-afterglimpse.png" alt="Afterglimpse" height="36"></a>
+  <a href="https://behindprompt.substack.com/"><img src="./assets/link-substack.png" alt="Substack" height="36"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/link-ai-hub.png" alt="AI Hub" height="36"></a>
+  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/link-geo-book.png" alt="GEO Book" height="36"></a>
 </p>
 
----
+I lead enterprise AI transformation, work across data and operations, and chair a 3,000-member data science community. Tap any tile to explore.
 
-### 👋 Hi, I'm Weiwei.
+<img src="./assets/bar-my-work.png" alt="My Work" width="100%">
 
-I'm a strategy and transformation leader focused on turning AI and data into better decisions, better ways of working, and measurable business value.
-
-I lead enterprise AI transformation, work across data and operations, and use advanced AI/ML to support business and investment decisions. I also chair a 3,000-member data science community.
-
-Here you’ll find what I’m working on. **Work** is where I share perspectives, frameworks, and tools across digital transformation, AI, and data. **Things I Create** is where I bring together my curiosity and creativity to design and build products.
-
----
-
-## 💼 My Work
-
-I focus on one question: **How do you move AI from experimentation to changing how the business actually works?**
-
-My approach follows five connected parts: build fluency, preserve expertise, transform workflows, measure value, and create the operating system that keeps it moving.
+<img src="./assets/bar-01.png" alt="01 Build AI fluency & adoption" width="100%">
 
 <p align="center">
-  <img src="./assets/flywheel-v3.svg" alt="The AI flywheel: 01 Build AI fluency and adoption. 02 Preserve knowledge and expertise. 03 Transform business workflows. 04 Measure success. 05 Operations and communication." width="80%">
+  <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
+  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
+  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
 </p>
 
-### 01 · Build AI fluency & adoption
-
-Give people a reason to use AI, then help them get good at using it on real work.
-
-- 🧭 **AI Fluency Self-Assessment**: Identifies where someone is today and creates a practical 30-day learning path
-- 🏆 **AI Champions Kit**: Gives champions the workshops, tools and working sessions to help adoption spread through a team
-- 🧰 **[everyday-ai-playbook](https://wei-wei-hu.github.io/everyday-ai-playbook/)**: 25 practical ways to use AI across work, decisions, time and everyday life
-- 📡 **enterprise-ai-digest**: Turns a week of enterprise AI news into a five-minute executive brief
-
-### 02 · Preserve knowledge & expertise
-
-Turn expert knowledge into something teams and AI can use.
-
-- 🧠 **Expert-to-Skill Kit**: Captures an expert's judgment through guided interviews and turns it into a reusable AI skill
-- 📒 **Decision Log**: Preserves what was decided, why it was decided and what was expected to happen
-
-### 03 · Transform business workflows
-
-Start with the work itself. Decide where AI should assist, improve, redesign, and where people should remain in control.
-
-- 🔍 **Workflow Opportunity Scanner**: Breaks down a workflow and identifies where AI can automate, assist or remain human-led
-- 🏗️ **workflow-architect**: Takes a workflow from process mapping through AI opportunities, requirements and agent specifications
-
-### 04 · Measure transformation success
-
-Measure how AI improves the way work gets done, creates business value, and delivers financial results.
-
-- 📈 **[AI Performance & ROI](https://wei-wei-hu.github.io/ai-performance-roi/)**: Measures AI adoption, operational performance and business value, with an ROI calculator for investment decisions
-- 🎯 **AI Value Scorecard**: Tracks whether AI is improving time, quality, adoption and business outcomes
-- 🔁 **AI Operating Kit**: Creates a recurring management process for reviewing the portfolio, results, decisions and next actions
-
-### 05 · Lead transformation & operations
-
-Transformation needs an operating system around the technology: priorities, decisions, ownership, communication and follow-through.
-
-- ✉️ **Leader's Brief Pack**: Turns complex work into concise executive decision memos and stakeholder updates
-- 🏭 **AI Use Case & Agent Factory**: Keeps every use case and agent in one portfolio with its owner, stage, value and next decision
-- 🎙️ **[From Data to Decisions](https://www.productcoalition.com/p/ep103-from-data-to-decisions-making)**: Product Coalition conversation on turning analytics into decisions and action with AI
-- 🎤 **[Data + AI Summit 2025](https://www.databricks.com/dataaisummit/speaker/weiwei-hu)**: My talk on connecting big-data strategy to business priorities
-
-### ✍️ What I Write About
-
-I write about what I learn from working at the intersection of AI, data, leadership and operations.
-
-- 📰 **[Afterglimpse](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432)**: Tech, leadership and the operations that connect them
-- ✍️ **[Behind The Prompt](https://behindprompt.substack.com/)**: Essays on technology, leadership and innovation, including my **[Make AI Work](https://behindprompt.substack.com/s/make-ai-work)** series
-- 📘 **[Generative Engine Optimization](https://www.amazon.com/dp/B0FX2B9WH4)**: My book on getting found when people ask AI before they ask Google
-- 📝 **[Towards Data Science](https://towardsdatascience.com/author/weiwei.hu/)**: My articles on making AI work, including workflow redesign, AI agents and business impact
-
----
-
-## 🌿 Things I Create
-
-I’m always curious and love creating things. Some of my favorite projects grow out of everyday life and the things I care about.
+<p align="center"><b>Everyday AI Playbook</b>: three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/">open the playbook</a></p>
 
 <p align="center">
-  <img src="./assets/things-i-create-v3.svg" alt="Things I create, from everyday life: AI Hub, Program Status Board, The Atelier, Life Designer Pro and Evera Table, each shown as an illustrated card." width="80%">
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/agents/"><img src="./assets/tile-playbook-2-agents.png" alt="Playbook 2 · Agents: 12 Practical AI Agents. Hand recurring work to AI agents" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="32%"></a>
 </p>
 
-- ⚡ **[AI Hub](https://wei-wei-hu.github.io/ai-hub/)**: Brings my practical AI tools, guides and experiments together in one place
-- 📋 **[Program Status Board](https://wei-wei-hu.github.io/program-management/)**: Keeps projects, milestones, dependencies and updates together, then turns the record into weekly and monthly reports
-- 🪡 **[The Atelier](https://wei-wei-hu.github.io/the-atelier/)**: Helps you plan what matters at work and in life, then keeps a record of what you accomplish
-- 🧭 **[Life Designer Pro](https://wei-wei-hu.github.io/life-designer-pro/)**: Helps you explore possible career and life paths and turn them into concrete experiments
-- 🥗 **[Evera Table](https://everatable.pages.dev)**: Turns what you already have in your kitchen into meals you actually want to make
-
----
-
-## 📬 Connect with me
+<img src="./assets/bar-02.png" alt="02 Preserve knowledge & expertise" width="100%">
 
 <p align="center">
-  <a href="https://weiweihu.carrd.co/"><img src="https://img.shields.io/badge/Website-weiweihu.carrd.co-F2A97E?style=for-the-badge&logoColor=17141F" alt="Website: weiweihu.carrd.co"></a>
-  <a href="https://www.linkedin.com/in/weiweihu/"><img src="https://img.shields.io/badge/LinkedIn-weiweihu-C98BB9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: weiweihu"></a>
+  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="32%">
+  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
+</p>
+
+<img src="./assets/bar-03.png" alt="03 Transform business workflows" width="100%">
+
+<p align="center">
+  <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="32%">
+  <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="32%">
+</p>
+
+<img src="./assets/bar-04.png" alt="04 Measure transformation success" width="100%">
+
+<p align="center">
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
+  <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="32%">
+  <img src="./assets/tile-ai-operating-kit.png" alt="AI Operating Kit: A recurring review of portfolio, results, and decisions" width="32%">
+</p>
+
+<img src="./assets/bar-05.png" alt="05 Lead transformation & operations" width="100%">
+
+<p align="center">
+  <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="32%">
+  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
+</p>
+<p align="center">
+  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on analytics and AI" width="32%"></a>
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on big-data strategy and business priorities" width="32%"></a>
+</p>
+
+<img src="./assets/bar-create.png" alt="Things I Create" width="100%">
+
+<p align="center">
+  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/program-management/"><img src="./assets/tile-program-status-board.png" alt="Program Status Board: Projects and milestones, turned into reports" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/the-atelier/"><img src="./assets/tile-the-atelier.png" alt="The Atelier: Plan what matters and record what you accomplish" width="32%"></a>
+</p>
+<p align="center">
+  <a href="https://wei-wei-hu.github.io/life-designer-pro/"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
+  <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
+</p>
+
+<img src="./assets/bar-write.png" alt="What I Write About" width="100%">
+
+<p align="center">
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/tile-afterglimpse.png" alt="Afterglimpse: My LinkedIn newsletter on tech, leadership, and operations" width="32%"></a>
+  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Essays on technology and leadership, including Make AI Work" width="32%"></a>
+</p>
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/tile-generative-engine-optimization.png" alt="Generative Engine Optimization: My book on getting found when people ask AI" width="32%"></a>
+  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Articles on workflow redesign, agents, and impact" width="32%"></a>
+</p>
+
+<img src="./assets/bar-connect.png" alt="Connect with Me" width="100%">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
+  <a href="https://weiweihu.carrd.co/"><img src="./assets/link-website.png" alt="Website" height="36"></a>
 </p>
 
 ---
