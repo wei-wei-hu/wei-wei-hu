@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. Strategy and transformation leader turning AI into better decisions, simplified workflows, and measurable business value." width="100%">
+  <img src="./assets/banner.png" alt="Strategy and transformation leader. I turn AI and data into better decisions, simplified workflows, and measurable business value." width="100%">
 </p>
 
 <p align="center">
@@ -18,73 +18,65 @@ I lead enterprise AI transformation, work across data and operations, and chair 
 <img src="./assets/bar-01.png" alt="01 Build AI fluency & adoption" width="100%">
 
 <p align="center">
-  <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
-  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
-  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
+  <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="24%">
+  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="24%">
+  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="24%">
 </p>
 
 <p align="center"><b>Everyday AI Playbook</b>: three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/">open the playbook</a></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/agents/"><img src="./assets/tile-playbook-2-agents.png" alt="Playbook 2 · Agents: 12 Practical AI Agents. Hand recurring work to AI agents" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/agents/"><img src="./assets/tile-playbook-2-agents.png" alt="Playbook 2 · Agents: 12 Practical AI Agents. Hand recurring work to AI agents" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="24%"></a>
 </p>
 
 <img src="./assets/bar-02.png" alt="02 Preserve knowledge & expertise" width="100%">
 
 <p align="center">
-  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="32%">
-  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
+  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="24%">
+  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="24%">
 </p>
 
 <img src="./assets/bar-03.png" alt="03 Transform business workflows" width="100%">
 
 <p align="center">
-  <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="32%">
-  <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="32%">
+  <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="24%">
+  <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="24%">
 </p>
 
 <img src="./assets/bar-04.png" alt="04 Measure transformation success" width="100%">
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-performance-roi/"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
-  <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="32%">
-  <img src="./assets/tile-ai-operating-kit.png" alt="AI Operating Kit: A recurring review of portfolio, results, and decisions" width="32%">
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="24%"></a>
+  <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="24%">
+  <img src="./assets/tile-ai-operating-kit.png" alt="AI Operating Kit: A recurring review of portfolio, results, and decisions" width="24%">
 </p>
 
 <img src="./assets/bar-05.png" alt="05 Lead transformation & operations" width="100%">
 
 <p align="center">
-  <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="32%">
-  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
-</p>
-<p align="center">
-  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on analytics and AI" width="32%"></a>
-  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on big-data strategy and business priorities" width="32%"></a>
+  <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="24%">
+  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="24%">
+  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on analytics and AI" width="24%"></a>
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on big-data strategy and business priorities" width="24%"></a>
 </p>
 
 <img src="./assets/bar-create.png" alt="Things I Create" width="100%">
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/program-management/"><img src="./assets/tile-program-status-board.png" alt="Program Status Board: Projects and milestones, turned into reports" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/the-atelier/"><img src="./assets/tile-the-atelier.png" alt="The Atelier: Plan what matters and record what you accomplish" width="32%"></a>
-</p>
-<p align="center">
-  <a href="https://wei-wei-hu.github.io/life-designer-pro/"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
-  <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/life-designer-pro/"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="24%"></a>
+  <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
 </p>
 
 <img src="./assets/bar-write.png" alt="What I Write About" width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/tile-afterglimpse.png" alt="Afterglimpse: My LinkedIn newsletter on tech, leadership, and operations" width="32%"></a>
-  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Essays on technology and leadership, including Make AI Work" width="32%"></a>
-</p>
-<p align="center">
-  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/tile-generative-engine-optimization.png" alt="Generative Engine Optimization: My book on getting found when people ask AI" width="32%"></a>
-  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Articles on workflow redesign, agents, and impact" width="32%"></a>
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/tile-afterglimpse.png" alt="Afterglimpse: My LinkedIn newsletter on tech, leadership, and operations" width="24%"></a>
+  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Essays on technology and leadership, including Make AI Work" width="24%"></a>
+  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/tile-generative-engine-optimization.png" alt="Generative Engine Optimization: My book on getting found when people ask AI" width="24%"></a>
+  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Articles on workflow redesign, agents, and impact" width="24%"></a>
 </p>
 
 <img src="./assets/bar-connect.png" alt="Connect with Me" width="100%">
