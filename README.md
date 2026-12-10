@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. I lead AI transformation. I'm an AI transformation leader, business strategist, and book author who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents." width="100%">
+  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. I lead AI transformation. I'm a business strategist and book author who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents. I also chair a 3,000-member data science community at HP." width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/link-geo-book.png" alt="GEO Book" height="36"></a>
 </p>
 
-<p align="center">I also chair a 3,000-member data science community. Tap any tile below to explore my work.</p>
+<p align="center">Tap any tile below to explore my work.</p>
 
 <img src="./assets/bar-expertise.png" alt="Core Expertise" width="100%">
 
@@ -74,13 +74,17 @@
   <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
 </p>
 
-<img src="./assets/bar-write.png" alt="What I Write About" width="100%">
+<img src="./assets/bar-write.png" alt="Thought Leadership and Industry Presence" width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/tile-afterglimpse.png" alt="Afterglimpse: My LinkedIn newsletter on tech, leadership, and operations" width="24%"></a>
-  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Essays on technology and leadership, including Make AI Work" width="24%"></a>
-  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/tile-generative-engine-optimization.png" alt="Generative Engine Optimization: My book on getting found when people ask AI" width="24%"></a>
-  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Articles on workflow redesign, agents, and impact" width="24%"></a>
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
+  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="24%"></a>
+  <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="24%"></a>
+</p>
+<p align="center">
+  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="24%"></a>
+  <a href="https://github.com/wei-wei-hu"><img src="./assets/tile-github.png" alt="GitHub: Practical AI toolkits and agent workflows" width="24%"></a>
+  <a href="https://weiweihu.carrd.co/"><img src="./assets/tile-website.png" alt="Website: My professional portfolio" width="24%"></a>
 </p>
 
 <img src="./assets/bar-connect.png" alt="Connect with Me" width="100%">
