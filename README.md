@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. I lead AI transformation. I'm a business strategist and book author who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents. I also chair a 3,000-member data science community at HP." width="100%">
+  <img src="./assets/banner.png" alt="Hi, I'm Weiwei Hu. I lead AI transformation. I'm an AI transformation leader, business strategist, and book author who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents. I also chair a 3,000-member data science community at HP." width="100%">
 </p>
 
 <p align="center">
