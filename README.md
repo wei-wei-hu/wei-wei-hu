@@ -94,8 +94,6 @@
 
 <p align="center">Analytics and decision intelligence that turn data into executive decisions.<br>I chair a 3,000-member data science community at HP, where much of this is tested with real teams.</p>
 
-<img src="./assets/area-talks-podcast-articles.png" alt="Talks, Podcast & Articles: analytics and decision intelligence at work" width="100%">
-
 <p align="center">
   <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
   <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>
