@@ -143,17 +143,15 @@
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a>. A star helps other people find them.</sub></p>
 
 <a name="writing-and-talks"></a>
-<img src="./assets/head-thought-leadership-2.png" alt="Thought Leadership and Industry Presence" width="100%">
+<img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
 
 <p align="center"><b>Author of <a href="https://www.amazon.com/dp/B0FX2B9WH4"><i>Generative Engine Optimization (GEO): From Search Ranking to Search Representation</i></a></b> (2025)<br>How brands show up in AI-generated answers, and what changes when search becomes representation.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="32%"></a>
-  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="32%"></a>
-</p>
-<p align="center">
-  <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="32%"></a>
-  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="32%"></a>
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="24%"></a>
+  <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="24%"></a>
+  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="24%"></a>
 </p>
 
 <a name="connect"></a>
