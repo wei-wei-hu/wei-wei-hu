@@ -39,7 +39,7 @@
 
 <img src="./assets/area-enterprise-ai-transformation.png" alt="Enterprise AI Transformation: from experimentation to operational deployment" width="100%">
 
-<details>
+<details open>
 <summary>Frameworks · AI Fluency Self-Assessment · AI Use Case &amp; Agent Factory</summary>
 <br>
 <p align="center">
@@ -57,7 +57,7 @@
   <a href="https://towardsdatascience.com/not-everything-needs-automation-5-practical-ai-agents-that-deliver-enterprise-value/"><img src="./assets/tile-5-practical-ai-agents.png" alt="Not Everything Needs Automation: 5 Practical AI Agents That Deliver Enterprise Value. Towards Data Science article on what works with AI agents inside enterprise organizations" width="32%"></a>
 </p>
 
-<details>
+<details open>
 <summary>Frameworks · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
 <br>
 <p align="center">
@@ -75,7 +75,7 @@
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi-2"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
 
-<details>
+<details open>
 <summary>Frameworks · AI Value Scorecard · AI Operating Kit</summary>
 <br>
 <p align="center">
