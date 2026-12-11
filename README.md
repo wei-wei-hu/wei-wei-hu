@@ -57,17 +57,6 @@
   <a href="https://towardsdatascience.com/not-everything-needs-automation-5-practical-ai-agents-that-deliver-enterprise-value/"><img src="./assets/tile-5-practical-ai-agents.png" alt="Not Everything Needs Automation: 5 Practical AI Agents That Deliver Enterprise Value. Towards Data Science article on what works with AI agents inside enterprise organizations" width="32%"></a>
 </p>
 
-<details open>
-<summary>Frameworks · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
-<br>
-<p align="center">
-  <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="32%">
-  <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="32%">
-  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="32%">
-</p>
-<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
-
 <img src="./assets/area-ai-economics.png" alt="AI Economics: technology investment to profitability, productivity and growth" width="100%">
 
 <p align="center">
