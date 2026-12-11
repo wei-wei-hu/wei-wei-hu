@@ -64,16 +64,6 @@
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi-2"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
 
-<details open>
-<summary>Frameworks · AI Value Scorecard · AI Operating Kit</summary>
-<br>
-<p align="center">
-  <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="32%">
-  <img src="./assets/tile-ai-operating-kit.png" alt="AI Operating Kit: A recurring review of portfolio, results, and decisions" width="32%">
-</p>
-<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
-
 <img src="./assets/strand-02-practical-ai-implementation.png" alt="02 Practical AI Implementation: free tools, playbooks and dashboards you can use today" width="100%">
 
 <img src="./assets/area-everyday-ai-playbook.png" alt="Everyday AI Playbook: three free playbooks, prompts, agents and build" width="100%">
