@@ -35,7 +35,19 @@
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
 
-<img src="./assets/strand-01-enterprise-ai-expertise.png" alt="01 Enterprise AI Expertise: agentic workflows and AI economics" width="100%">
+<img src="./assets/strand-01-enterprise-ai-expertise.png" alt="01 Enterprise AI Expertise: transformation, agentic workflows and AI economics" width="100%">
+
+<p align="center"><b>Enterprise AI Transformation</b></p>
+
+<details>
+<summary>Frameworks · AI Fluency Self-Assessment · AI Use Case &amp; Agent Factory</summary>
+<br>
+<p align="center">
+  <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
+  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
+</p>
+<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
+</details>
 
 <p align="center"><b>Agentic AI &amp; Workflow Design</b></p>
 
