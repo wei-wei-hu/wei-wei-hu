@@ -124,8 +124,6 @@
 <a name="things-i-create"></a>
 <img src="./assets/head-create.png" alt="Things I Create" width="100%">
 
-<p align="center">Apps I design and build outside work, for everyday life. Every tile opens the live app.</p>
-
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub-2"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="24%"></a>
   <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="24%"></a>
