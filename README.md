@@ -4,19 +4,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
-  <a href="https://weiweihu.carrd.co/"><img src="./assets/link-website.png" alt="Website" height="36"></a>
+  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co"><img src="./assets/link-website.png" alt="Website" height="36"></a>
   <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/link-afterglimpse.png" alt="Afterglimpse newsletter" height="36"></a>
-  <a href="https://behindprompt.substack.com/"><img src="./assets/link-substack.png" alt="Behind the Prompt on Substack" height="36"></a>
-  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/link-ai-hub.png" alt="AI Hub" height="36"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com"><img src="./assets/link-substack.png" alt="Behind the Prompt on Substack" height="36"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub"><img src="./assets/link-ai-hub.png" alt="AI Hub" height="36"></a>
   <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/link-geo-book.png" alt="GEO Book on Amazon" height="36"></a>
 </p>
 
 <p align="center">
-  <b>Start here</b> &nbsp;·&nbsp;
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/">Free AI playbooks</a> &nbsp;·&nbsp;
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/">AI Learning Hub</a> &nbsp;·&nbsp;
-  <a href="https://wei-wei-hu.github.io/ai-performance-roi/">AI ROI calculator</a> &nbsp;·&nbsp;
-  <a href="https://www.amazon.com/dp/B0FX2B9WH4">The GEO book</a>
+  <b>New here?</b> Start with the free <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook"><b>Everyday AI Playbook</b></a>: 25 prompts, 12 agents and a build guide you can use today.<br>
+  <sub>Hit <b>Follow</b> at the top of this page to get new tools and playbooks as I publish them.</sub>
 </p>
 
 <p align="center">
@@ -37,20 +34,22 @@
 
 <img src="./assets/bar-01-build-ai-fluency-and-adoption.png" alt="01 Build AI fluency & adoption" width="100%">
 
-<p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/">open the playbook</a></p>
+<p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-2">open the playbook</a></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/agents/"><img src="./assets/tile-playbook-2-agents.png" alt="Playbook 2 · Agents: 12 Practical AI Agents. Hand recurring work to AI agents" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-prompts"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/agents/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-agents"><img src="./assets/tile-playbook-2-agents.png" alt="Playbook 2 · Agents: 12 Practical AI Agents. Hand recurring work to AI agents" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/build/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-build"><img src="./assets/tile-playbook-3-build.png" alt="Playbook 3 · Build: Build with AI. AI agent instructions for building software" width="32%"></a>
 </p>
 
-<p align="center"><b>AI Learning Hub</b> · learn AI and agents from the experts · <a href="https://wei-wei-hu.github.io/ai-learning-hub/">open the hub</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">GitHub repository</a></p>
+<p align="center"><sub>Found these useful? New playbooks and tools go out first in <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><b>Afterglimpse</b>, my LinkedIn newsletter</a>.</sub></p>
+
+<p align="center"><b>AI Learning Hub</b> · learn AI and agents from the experts · <a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub">open the hub</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">GitHub repository</a></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./assets/tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/"><img src="./assets/tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/"><img src="./assets/tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-2"><img src="./assets/tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-pathway"><img src="./assets/tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-talks"><img src="./assets/tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="32%"></a>
 </p>
 
 <details>
@@ -98,7 +97,7 @@
 <img src="./assets/bar-05-measure-transformation-success.png" alt="05 Measure transformation success" width="100%">
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-performance-roi/"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
 
 <details>
@@ -129,10 +128,12 @@
 <p align="center">Apps I design and build in the open. Every tile opens the live app.</p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-hub/"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/life-designer-pro/"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
-  <a href="https://everatable.pages.dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub-2"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
+  <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
 </p>
+
+<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a>. A star helps other people find them.</sub></p>
 
 <a name="core-expertise"></a>
 <img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
@@ -148,7 +149,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="32%"></a>
-  <a href="https://behindprompt.substack.com/"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="32%"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="32%"></a>
 </p>
 <p align="center">
   <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="32%"></a>
@@ -158,11 +159,12 @@
 <a name="connect"></a>
 <img src="./assets/head-connect-3.png" alt="Connect with Me" width="100%">
 
-<p align="center">LinkedIn is the fastest way to reach me. My website has the full portfolio and speaking details.</p>
+<p align="center">Two ways to keep up: hit <b>Follow</b> at the top of this page for new tools and playbooks,<br>and subscribe to <b>Afterglimpse</b> for the thinking behind them. LinkedIn is the fastest way to reach me.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
-  <a href="https://weiweihu.carrd.co/"><img src="./assets/link-website.png" alt="Website" height="36"></a>
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/link-afterglimpse.png" alt="Subscribe to Afterglimpse" height="36"></a>
+  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co-2"><img src="./assets/link-website.png" alt="Website" height="36"></a>
 </p>
 
 <p align="center"><sub><a href="#my-work">Back to top</a></sub></p>
