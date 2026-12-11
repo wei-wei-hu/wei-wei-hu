@@ -32,14 +32,14 @@
 
 <p align="center">Five areas I bring to leadership teams. The work below shows each one in practice.</p>
 
-<img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
+<img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Human Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
 
 <p align="center">My work, organized by the five areas above.<br>Tiles marked <b>OPEN →</b> are live. The toolkit behind each area is one click away.</p>
 
-<img src="./assets/area-01-enterprise-ai-transformation.png" alt="01 Enterprise AI Transformation: from first fluency to production" width="100%">
+<img src="./assets/area-01-enterprise-ai-transformation.png" alt="01 Enterprise AI Transformation: from experimentation to operational deployment" width="100%">
 
 <p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook">open the playbook</a></p>
 
@@ -69,7 +69,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/area-02-agentic-ai-and-workflow-design.png" alt="02 Agentic AI & Workflow Design: AI and agents inside recurring work" width="100%">
+<img src="./assets/area-02-agentic-ai-and-workflow-design.png" alt="02 Agentic AI & Workflow Design: AI inside recurring business responsibilities" width="100%">
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
@@ -86,7 +86,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/area-03-ai-economics.png" alt="03 AI Economics: from investment to measured value" width="100%">
+<img src="./assets/area-03-ai-economics.png" alt="03 AI Economics: investment to profitability, productivity and growth" width="100%">
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
@@ -102,7 +102,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/area-04-strategic-decision-making.png" alt="04 Strategic Decision-Making: analytics that drive executive action" width="100%">
+<img src="./assets/area-04-strategic-decision-making.png" alt="04 Strategic Decision-Making: analytics and intelligence for executive decisions" width="100%">
 
 <p align="center">
   <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>
@@ -119,7 +119,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/area-05-cross-functional-leadership.png" alt="05 Cross-Functional Leadership: talent, influence and human judgment" width="100%">
+<img src="./assets/area-05-human-leadership.png" alt="05 Human Leadership: talent, influence and judgment in AI-enabled organizations" width="100%">
 
 <p align="center">I chair a 3,000-member data science community at HP, where much of this work is tested with real teams.</p>
 
