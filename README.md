@@ -30,14 +30,10 @@
 <a name="core-expertise"></a>
 <img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
 
-<p align="center">Five areas I bring to leadership teams. My work below draws on all of them.</p>
-
 <img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Human Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
-
-<p align="center">Three strands of work. Tiles marked <b>OPEN →</b> are live; the frameworks behind each area are one click away.</p>
 
 <img src="./assets/strand-01-enterprise-ai-expertise.png" alt="01 Enterprise AI Expertise: transformation, agentic workflows and AI economics" width="100%">
 
