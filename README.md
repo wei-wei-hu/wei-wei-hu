@@ -86,10 +86,10 @@
 
 <p align="center">Analytics and decision intelligence that turn data into executive decisions, and the people side of leading with AI.<br>I chair a 3,000-member data science community at HP, where much of this is tested with real teams.</p>
 
-<p align="center"><b>Podcast and articles</b></p>
+<p align="center"><b>Talks, podcast and articles</b></p>
 
 <p align="center">
-  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: My podcast and newsletter on technology, leadership, and innovation" width="32%"></a>
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
   <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>  <a href="https://towardsdatascience.com/turning-product-data-into-strategic-decisions/"><img src="./assets/tile-product-data-to-strategic-decisions.png" alt="Turning Product Data into Strategic Decisions: Towards Data Science article on product analytics for business leaders, beyond KPIs and dashboards" width="32%"></a>
 </p>
 
@@ -149,12 +149,12 @@
 
 <p align="center"><b>Author of <a href="https://www.amazon.com/dp/B0FX2B9WH4"><i>Generative Engine Optimization (GEO): From Search Ranking to Search Representation</i></a></b> (2025)<br>How brands show up in AI-generated answers, and what changes when search becomes representation.</p>
 
-<p align="center"><b>Published work · Presentations · Newsletter</b></p>
+<p align="center"><b>Published work · Podcast · Newsletter</b></p>
 
 <p align="center">
   <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="24%"></a>
   <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="24%"></a>
-  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="24%"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: My podcast and newsletter on technology, leadership, and innovation" width="24%"></a>
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
 </p>
 
