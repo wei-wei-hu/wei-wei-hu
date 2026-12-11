@@ -23,6 +23,7 @@
   <a href="#business-strategic-leadership">Business &amp; strategic leadership</a> &nbsp;·&nbsp;
   <a href="#practical-ai-implementation">Practical AI implementation</a> &nbsp;·&nbsp;
   <a href="#thought-leadership">Thought leadership</a> &nbsp;·&nbsp;
+  <a href="#things-i-create">Outside work</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
   </sub>
 </p>
@@ -135,16 +136,13 @@
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-talks"><img src="./assets/tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="32%"></a>
 </p>
 
-<p align="center"><b>Dashboards and apps</b></p>
+<p align="center"><b>Dashboard</b></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="24%"></a>
-  <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="24%"></a>
-  <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="24%"></a>
-  <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
 
-<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a> · <a href="https://github.com/wei-wei-hu/ai-performance-roi">ai-performance-roi</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a>. A star helps other people find them.</sub></p>
+<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a> · <a href="https://github.com/wei-wei-hu/ai-performance-roi">ai-performance-roi</a>. A star helps other people find them.</sub></p>
 
 <a name="thought-leadership"></a>
 <img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
@@ -159,6 +157,20 @@
   <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="24%"></a>
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
 </p>
+
+<a name="things-i-create"></a>
+<img src="./assets/head-create.png" alt="Things I Create" width="100%">
+
+<p align="center">Apps I design and build outside work, for everyday life. Every tile opens the live app.</p>
+
+<p align="center">
+  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub-2"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="24%"></a>
+  <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="24%"></a>
+</p>
+
+<p align="center"><sub>Code: <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a></sub></p>
 
 <a name="connect"></a>
 <img src="./assets/head-connect-3.png" alt="Connect with Me" width="100%">
