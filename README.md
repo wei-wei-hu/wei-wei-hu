@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>New here?</b> Start with the free <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook"><b>Everyday AI Playbook</b></a>: 25 prompts, 12 agents and a build guide you can use today.<br>
+  <b>New here?</b> Start with the free <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook"><b>Everyday AI Playbook</b></a>: 25 prompts, 12 agents and an agent guide you can use today.<br>
   <sub>Hit <b>Follow</b> next to my name to get new tools and playbooks as I publish them.</sub>
 </p>
 
