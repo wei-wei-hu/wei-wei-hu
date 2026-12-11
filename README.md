@@ -19,13 +19,20 @@
 <p align="center">
   <sub>
   <b>On this page</b> &nbsp;·&nbsp;
+  <a href="#core-expertise">Expertise</a> &nbsp;·&nbsp;
   <a href="#my-work">My work</a> &nbsp;·&nbsp;
   <a href="#things-i-create">Apps I build</a> &nbsp;·&nbsp;
-  <a href="#core-expertise">Expertise</a> &nbsp;·&nbsp;
   <a href="#writing-and-talks">Writing &amp; talks</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
   </sub>
 </p>
+
+<a name="core-expertise"></a>
+<img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
+
+<p align="center">Five areas I bring to leadership teams. The work below shows each one in practice.</p>
+
+<img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
@@ -135,13 +142,6 @@
 
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a>. A star helps other people find them.</sub></p>
 
-<a name="core-expertise"></a>
-<img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
-
-<p align="center">What ties the work above together: five areas I bring to leadership teams.</p>
-
-<img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Cross-Functional Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
-
 <a name="writing-and-talks"></a>
 <img src="./assets/head-thought-leadership-2.png" alt="Thought Leadership and Industry Presence" width="100%">
 
@@ -167,7 +167,7 @@
   <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co-2"><img src="./assets/link-website.png" alt="Website" height="36"></a>
 </p>
 
-<p align="center"><sub><a href="#my-work">Back to top</a></sub></p>
+<p align="center"><sub><a href="#core-expertise">Back to top</a></sub></p>
 
 ---
 
