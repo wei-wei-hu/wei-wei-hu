@@ -20,9 +20,9 @@
   <sub>
   <b>On this page</b> &nbsp;·&nbsp;
   <a href="#core-expertise">Expertise</a> &nbsp;·&nbsp;
+  <a href="#writing-and-talks">Writing &amp; talks</a> &nbsp;·&nbsp;
   <a href="#my-work">My work</a> &nbsp;·&nbsp;
   <a href="#things-i-create">Apps I build</a> &nbsp;·&nbsp;
-  <a href="#writing-and-talks">Writing &amp; talks</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
   </sub>
 </p>
@@ -30,9 +30,21 @@
 <a name="core-expertise"></a>
 <img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
 
-<p align="center">Five areas I bring to leadership teams. The work below shows each one in practice.</p>
+<p align="center">Five areas I bring to leadership teams. My writing and work below show each one in practice.</p>
 
 <img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Human Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
+
+<a name="writing-and-talks"></a>
+<img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
+
+<p align="center"><b>Author of <a href="https://www.amazon.com/dp/B0FX2B9WH4"><i>Generative Engine Optimization (GEO): From Search Ranking to Search Representation</i></a></b> (2025)<br>How brands show up in AI-generated answers, and what changes when search becomes representation.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="24%"></a>
+  <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="24%"></a>
+  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="24%"></a>
+</p>
 
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
@@ -139,23 +151,12 @@
 <p align="center">Apps I design and build in the open, outside work. Every tile opens the live app.</p>
 
 <p align="center">
+  <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="32%"></a>
   <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
   <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
 </p>
 
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a>. A star helps other people find them.</sub></p>
-
-<a name="writing-and-talks"></a>
-<img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
-
-<p align="center"><b>Author of <a href="https://www.amazon.com/dp/B0FX2B9WH4"><i>Generative Engine Optimization (GEO): From Search Ranking to Search Representation</i></a></b> (2025)<br>How brands show up in AI-generated answers, and what changes when search becomes representation.</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/tile-linkedin.png" alt="LinkedIn: Posts, perspectives, and my Afterglimpse newsletter" width="24%"></a>
-  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com-2"><img src="./assets/tile-behind-the-prompt.png" alt="Behind The Prompt: Newsletter on technology, leadership, and innovation" width="24%"></a>
-  <a href="https://medium.com/@weiwei.hu"><img src="./assets/tile-medium.png" alt="Medium: AI business strategy and professional career development" width="24%"></a>
-  <a href="https://towardsdatascience.com/author/weiwei.hu/"><img src="./assets/tile-towards-data-science.png" alt="Towards Data Science: Applied AI and business analytics" width="24%"></a>
-</p>
 
 <a name="connect"></a>
 <img src="./assets/head-connect-3.png" alt="Connect with Me" width="100%">
