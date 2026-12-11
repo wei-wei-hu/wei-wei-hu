@@ -44,6 +44,14 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
+<p align="center"><b>Agentic AI &amp; Workflow Design in practice</b></p>
+
+<p align="center">
+  <a href="https://towardsdatascience.com/how-to-make-ai-work-for-end-to-end-business-processes/"><img src="./assets/tile-ai-end-to-end-business-processes.png" alt="How to Make AI Work for End-to-End Business Processes: Towards Data Science article on simplifying workflows, connecting knowledge and rules, and coordinating AI agents" width="32%"></a>
+  <a href="https://towardsdatascience.com/redesign-work-before-you-add-more-ai-agents/"><img src="./assets/tile-redesign-work-before-ai-agents.png" alt="Redesign Work Before You Add More AI Agents: Towards Data Science article on mapping AI value, designing workflows, redefining talent and measuring results" width="32%"></a>
+  <a href="https://towardsdatascience.com/not-everything-needs-automation-5-practical-ai-agents-that-deliver-enterprise-value/"><img src="./assets/tile-5-practical-ai-agents.png" alt="Not Everything Needs Automation: 5 Practical AI Agents That Deliver Enterprise Value. Towards Data Science article on what works with AI agents inside enterprise organizations" width="32%"></a>
+</p>
+
 <details>
 <summary><b>Agentic AI &amp; Workflow Design</b> · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
 <br>
@@ -54,6 +62,13 @@
 </p>
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
+
+<p align="center"><b>AI Economics in practice</b></p>
+
+<p align="center">
+  <a href="https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/"><img src="./assets/tile-ai-kpis-adoption-performance-roi.png" alt="How to Measure AI Adoption, Performance, and ROI With 12 KPIs: Towards Data Science article with baselines, targets and a worked example" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi-2"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
+</p>
 
 <details>
 <summary><b>AI Economics</b> · AI Value Scorecard · AI Operating Kit</summary>
@@ -123,17 +138,13 @@
 <p align="center"><b>Dashboards and apps</b></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub-2"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/the-atelier/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=the-atelier"><img src="./assets/tile-the-atelier.png" alt="The Atelier: An AI-assisted planner. Plan your days and turn what you finish into accomplishments" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="24%"></a>
+  <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="24%"></a>
 </p>
 
-<p align="center">
-  <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
-  <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
-</p>
-
-<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a> · <a href="https://github.com/wei-wei-hu/ai-performance-roi">ai-performance-roi</a> · <a href="https://github.com/wei-wei-hu/ai-hub">ai-hub</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a>. A star helps other people find them.</sub></p>
+<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a> · <a href="https://github.com/wei-wei-hu/ai-performance-roi">ai-performance-roi</a> · <a href="https://github.com/wei-wei-hu/the-atelier">the-atelier</a> · <a href="https://github.com/wei-wei-hu/life-designer-pro">life-designer-pro</a>. A star helps other people find them.</sub></p>
 
 <a name="thought-leadership"></a>
 <img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
