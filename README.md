@@ -136,8 +136,6 @@
 <a name="connect"></a>
 <img src="./assets/head-connect-3.png" alt="Connect with Me" width="100%">
 
-<p align="center">Two ways to keep up: hit <b>Follow</b> next to my name for new tools and playbooks,<br>and subscribe to <b>Afterglimpse</b> for the thinking behind them. LinkedIn is the fastest way to reach me.</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/link-linkedin.png" alt="LinkedIn" height="36"></a>
   <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/link-afterglimpse.png" alt="Subscribe to Afterglimpse" height="36"></a>
