@@ -19,24 +19,32 @@
 <p align="center">
   <sub>
   <b>On this page</b> &nbsp;·&nbsp;
-  <a href="#enterprise-ai-expertise">Enterprise AI expertise</a> &nbsp;·&nbsp;
-  <a href="#business-strategic-leadership">Business &amp; strategic leadership</a> &nbsp;·&nbsp;
-  <a href="#practical-ai-implementation">Practical AI implementation</a> &nbsp;·&nbsp;
+  <a href="#core-expertise">Core expertise</a> &nbsp;·&nbsp;
+  <a href="#my-work">My work</a> &nbsp;·&nbsp;
   <a href="#thought-leadership">Thought leadership</a> &nbsp;·&nbsp;
   <a href="#things-i-create">Outside work</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
   </sub>
 </p>
 
-<a name="enterprise-ai-expertise"></a>
-<img src="./assets/head-enterprise-ai-expertise.png" alt="Enterprise AI Expertise" width="100%">
+<a name="core-expertise"></a>
+<img src="./assets/head-core-expertise.png" alt="Core Expertise" width="100%">
 
-<p align="center">Five areas I bring to leadership teams. The frameworks behind the first three are one click away below;<br>decision-making and leadership have their own section next.</p>
+<p align="center">Five areas I bring to leadership teams. My work below draws on all of them.</p>
 
 <img src="./assets/expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Human Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
+<a name="my-work"></a>
+<img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
+
+<p align="center">Three strands of work. Tiles marked <b>OPEN →</b> are live; the frameworks behind each area are one click away.</p>
+
+<img src="./assets/strand-01-enterprise-ai-expertise.png" alt="01 Enterprise AI Expertise: transformation, agentic workflows and AI economics" width="100%">
+
+<p align="center"><b>Enterprise AI Transformation</b></p>
+
 <details>
-<summary><b>Enterprise AI Transformation</b> · AI Fluency Self-Assessment · AI Use Case &amp; Agent Factory</summary>
+<summary>Frameworks · AI Fluency Self-Assessment · AI Use Case &amp; Agent Factory</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
@@ -45,7 +53,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<p align="center"><b>Agentic AI &amp; Workflow Design in practice</b></p>
+<p align="center"><b>Agentic AI &amp; Workflow Design</b></p>
 
 <p align="center">
   <a href="https://towardsdatascience.com/how-to-make-ai-work-for-end-to-end-business-processes/"><img src="./assets/tile-ai-end-to-end-business-processes.png" alt="How to Make AI Work for End-to-End Business Processes: Towards Data Science article on simplifying workflows, connecting knowledge and rules, and coordinating AI agents" width="32%"></a>
@@ -54,7 +62,7 @@
 </p>
 
 <details>
-<summary><b>Agentic AI &amp; Workflow Design</b> · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
+<summary>Frameworks · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="32%">
@@ -64,7 +72,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<p align="center"><b>AI Economics in practice</b></p>
+<p align="center"><b>AI Economics</b></p>
 
 <p align="center">
   <a href="https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/"><img src="./assets/tile-ai-kpis-adoption-performance-roi.png" alt="How to Measure AI Adoption, Performance, and ROI With 12 KPIs: Towards Data Science article with baselines, targets and a worked example" width="32%"></a>
@@ -72,7 +80,7 @@
 </p>
 
 <details>
-<summary><b>AI Economics</b> · AI Value Scorecard · AI Operating Kit</summary>
+<summary>Frameworks · AI Value Scorecard · AI Operating Kit</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="32%">
@@ -81,42 +89,7 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<a name="business-strategic-leadership"></a>
-<img src="./assets/head-business-strategic-leadership.png" alt="Business & Strategic Leadership: analytics and decision intelligence for executive decisions" width="100%">
-
-<p align="center">Analytics and decision intelligence that turn data into executive decisions, and the people side of leading with AI.<br>I chair a 3,000-member data science community at HP, where much of this is tested with real teams.</p>
-
-<p align="center"><b>Talks, podcast and articles</b></p>
-
-<p align="center">
-  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
-  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>  <a href="https://towardsdatascience.com/turning-product-data-into-strategic-decisions/"><img src="./assets/tile-product-data-to-strategic-decisions.png" alt="Turning Product Data into Strategic Decisions: Towards Data Science article on product analytics for business leaders, beyond KPIs and dashboards" width="32%"></a>
-</p>
-
-<details>
-<summary><b>Strategic Decision-Making</b> · Decision Log · Leader's Brief Pack</summary>
-<br>
-<p align="center">
-  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
-  <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="32%">
-</p>
-<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
-
-<details>
-<summary><b>Human Leadership</b> · AI Champions Kit · Enterprise AI Digest</summary>
-<br>
-<p align="center">
-  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
-  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
-</p>
-<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
-
-<a name="practical-ai-implementation"></a>
-<img src="./assets/head-practical-ai-implementation.png" alt="Practical AI Implementation: free tools, playbooks and apps you can use today" width="100%">
-
-<p align="center">Everything here is live. Every tile opens the tool.</p>
+<img src="./assets/strand-02-practical-ai-implementation.png" alt="02 Practical AI Implementation: free tools, playbooks and dashboards you can use today" width="100%">
 
 <p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-2">open the playbook</a></p>
 
@@ -143,6 +116,42 @@
 </p>
 
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a> · <a href="https://github.com/wei-wei-hu/ai-performance-roi">ai-performance-roi</a>. A star helps other people find them.</sub></p>
+
+<img src="./assets/strand-03-business-strategic-leadership.png" alt="03 Business & Strategic Leadership: analytics and decision intelligence for executive decisions" width="100%">
+
+<p align="center">Analytics and decision intelligence that turn data into executive decisions, and the people side of leading with AI.<br>I chair a 3,000-member data science community at HP, where much of this is tested with real teams.</p>
+
+<p align="center"><b>Talks, podcast and articles</b></p>
+
+<p align="center">
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
+  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>
+  <a href="https://towardsdatascience.com/turning-product-data-into-strategic-decisions/"><img src="./assets/tile-product-data-to-strategic-decisions.png" alt="Turning Product Data into Strategic Decisions: Towards Data Science article on product analytics for business leaders, beyond KPIs and dashboards" width="32%"></a>
+</p>
+
+<p align="center"><b>Strategic Decision-Making</b></p>
+
+<details>
+<summary>Frameworks · Decision Log · Leader's Brief Pack</summary>
+<br>
+<p align="center">
+  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
+  <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="32%">
+</p>
+<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
+</details>
+
+<p align="center"><b>Human Leadership</b></p>
+
+<details>
+<summary>Frameworks · AI Champions Kit · Enterprise AI Digest</summary>
+<br>
+<p align="center">
+  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
+  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
+</p>
+<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
+</details>
 
 <a name="thought-leadership"></a>
 <img src="./assets/head-thought-leadership-3.png" alt="Thought Leadership" width="100%">
@@ -183,7 +192,7 @@
   <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co-2"><img src="./assets/link-website.png" alt="Website" height="36"></a>
 </p>
 
-<p align="center"><sub><a href="#enterprise-ai-expertise">Back to top</a></sub></p>
+<p align="center"><sub><a href="#core-expertise">Back to top</a></sub></p>
 
 ---
 
