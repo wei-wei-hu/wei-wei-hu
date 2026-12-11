@@ -37,11 +37,11 @@
 <a name="my-work"></a>
 <img src="./assets/head-my-work-data.png" alt="My Work" width="100%">
 
-<p align="center">Six steps I take leadership teams through, from first AI fluency to measured results.<br>Tiles marked <b>OPEN →</b> are live. The toolkit behind each step is one click away.</p>
+<p align="center">My work, organized by the five areas above.<br>Tiles marked <b>OPEN →</b> are live. The toolkit behind each area is one click away.</p>
 
-<img src="./assets/bar-01-build-ai-fluency-and-adoption.png" alt="01 Build AI fluency & adoption" width="100%">
+<img src="./assets/area-01-enterprise-ai-transformation.png" alt="01 Enterprise AI Transformation: from first fluency to production" width="100%">
 
-<p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-2">open the playbook</a></p>
+<p align="center"><b>Everyday AI Playbook</b> · three free playbooks · <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook">open the playbook</a></p>
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-prompts"><img src="./assets/tile-playbook-1-prompts.png" alt="Playbook 1 · Prompts: 25 Practical Ways to Use AI. Copy-ready prompts for work and everyday life" width="32%"></a>
@@ -60,55 +60,40 @@
 </p>
 
 <details>
-<summary><b>In my toolkit for this step</b> · AI Fluency Self-Assessment · AI Champions Kit · Enterprise AI Digest</summary>
+<summary><b>In my toolkit for this area</b> · AI Fluency Self-Assessment · AI Use Case &amp; Agent Factory</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
-  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
-  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
+  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
 </p>
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/bar-02-turn-data-into-decisions.png" alt="02 Turn data into decisions" width="100%">
+<img src="./assets/area-02-agentic-ai-and-workflow-design.png" alt="02 Agentic AI & Workflow Design: AI and agents inside recurring work" width="100%">
 
 <p align="center">
-  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>
-  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
 </p>
 
-<img src="./assets/bar-03-preserve-knowledge-and-expertise.png" alt="03 Preserve knowledge & expertise" width="100%">
-
 <details>
-<summary><b>In my toolkit for this step</b> · Expert-to-Skill Kit · Decision Log</summary>
-<br>
-<p align="center">
-  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="32%">
-  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
-</p>
-<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
-
-<img src="./assets/bar-04-transform-business-workflows.png" alt="04 Transform business workflows" width="100%">
-
-<details>
-<summary><b>In my toolkit for this step</b> · Workflow Opportunity Scanner · Workflow Architect</summary>
+<summary><b>In my toolkit for this area</b> · Workflow Opportunity Scanner · Workflow Architect · Expert-to-Skill Kit</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-workflow-opportunity-scanner.png" alt="Workflow Opportunity Scanner: Where AI can automate, assist, or stay human-led" width="32%">
   <img src="./assets/tile-workflow-architect.png" alt="Workflow Architect: From process map to agent specification" width="32%">
+  <img src="./assets/tile-expert-to-skill-kit.png" alt="Expert-to-Skill Kit: Turn an expert's judgment into a reusable AI skill" width="32%">
 </p>
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/bar-05-measure-transformation-success.png" alt="05 Measure transformation success" width="100%">
+<img src="./assets/area-03-ai-economics.png" alt="03 AI Economics: from investment to measured value" width="100%">
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi"><img src="./assets/tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
 
 <details>
-<summary><b>In my toolkit for this step</b> · AI Value Scorecard · AI Operating Kit</summary>
+<summary><b>In my toolkit for this area</b> · AI Value Scorecard · AI Operating Kit</summary>
 <br>
 <p align="center">
   <img src="./assets/tile-ai-value-scorecard.png" alt="AI Value Scorecard: Is AI improving time, quality, and outcomes?" width="32%">
@@ -117,14 +102,33 @@
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
 
-<img src="./assets/bar-06-lead-transformation-and-operations.png" alt="06 Lead transformation & operations" width="100%">
+<img src="./assets/area-04-strategic-decision-making.png" alt="04 Strategic Decision-Making: analytics that drive executive action" width="100%">
+
+<p align="center">
+  <a href="https://www.productcoalition.com/p/ep103-from-data-to-decisions-making"><img src="./assets/tile-from-data-to-decisions.png" alt="From Data to Decisions: Product Coalition conversation on making analytics actionable" width="32%"></a>
+  <a href="https://www.databricks.com/dataaisummit/speaker/weiwei-hu"><img src="./assets/tile-data-ai-summit-2025.png" alt="Data + AI Summit 2025: My talk on connecting big-data strategy to business priorities" width="32%"></a>
+</p>
 
 <details>
-<summary><b>In my toolkit for this step</b> · Leader's Brief Pack · AI Use Case &amp; Agent Factory</summary>
+<summary><b>In my toolkit for this area</b> · Decision Log · Leader's Brief Pack</summary>
 <br>
 <p align="center">
+  <img src="./assets/tile-decision-log.png" alt="Decision Log: What was decided, why, and what was expected" width="32%">
   <img src="./assets/tile-leader-s-brief-pack.png" alt="Leader's Brief Pack: Complex work as concise decision memos" width="32%">
-  <img src="./assets/tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
+</p>
+<p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
+</details>
+
+<img src="./assets/area-05-cross-functional-leadership.png" alt="05 Cross-Functional Leadership: talent, influence and human judgment" width="100%">
+
+<p align="center">I chair a 3,000-member data science community at HP, where much of this work is tested with real teams.</p>
+
+<details>
+<summary><b>In my toolkit for this area</b> · AI Champions Kit · Enterprise AI Digest</summary>
+<br>
+<p align="center">
+  <img src="./assets/tile-ai-champions-kit.png" alt="AI Champions Kit: Workshops and tools that help adoption spread" width="32%">
+  <img src="./assets/tile-enterprise-ai-digest.png" alt="Enterprise AI Digest: A week of enterprise AI news as a quick executive brief" width="32%">
 </p>
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
 </details>
@@ -132,10 +136,9 @@
 <a name="things-i-create"></a>
 <img src="./assets/head-create.png" alt="Things I Create" width="100%">
 
-<p align="center">Apps I design and build in the open. Every tile opens the live app.</p>
+<p align="center">Apps I design and build in the open, outside work. Every tile opens the live app.</p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub-2"><img src="./assets/tile-ai-hub.png" alt="AI Hub: My AI tools, guides, and experiments in one place" width="32%"></a>
   <a href="https://wei-wei-hu.github.io/life-designer-pro/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=life-designer-pro"><img src="./assets/tile-life-designer-pro.png" alt="Life Designer Pro: Explore career and life paths through experiments" width="32%"></a>
   <a href="https://everatable.pages.dev?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everatable-pages-dev"><img src="./assets/tile-evera-table.png" alt="Evera Table: Turn what is in your kitchen into meals you want" width="32%"></a>
 </p>
