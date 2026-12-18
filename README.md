@@ -30,7 +30,7 @@
 <a name="core-expertise"></a>
 <img src="./assets/ui-head-core-expertise.png" alt="Core Expertise" width="100%">
 
-<img src="./assets/ui-expertise.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. Human Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
+<img src="./assets/ui-expertise-2.png" alt="Enterprise AI Transformation: From ideation and AI experimentation to operational production deployment. Agentic AI & Workflow Design: Integrating AI and agents into recurring business processes. AI Economics: Connecting technology investments to profitability, productivity, and growth. Strategic Decision-Making: Applying data analytics and intelligence to drive executive decisions and actions. People Leadership: Developing talent, building influence, and applying human judgment in AI-enabled organizations." width="100%">
 
 <a name="my-work"></a>
 <img src="./assets/ui-head-my-work-data.png" alt="My Work" width="100%">
