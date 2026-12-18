@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ui-banner-hello-3.png" alt="Hi, I'm Weiwei Hu. I'm an AI transformation and business management leader who helps senior executives translate artificial intelligence into measurable business results and rethink how organizations operate with AI and agents. I also chair a 3,000-member data science community at HP." width="100%">
+  <img src="./assets/ui-banner-hello-4.png" alt="Hi, I'm Weiwei Hu. AI, Analytics &amp; Transformation Leader | Cross-Functional Operations | Driving Better Decisions, Faster Execution &amp; Growth | Author. I'm an AI, analytics and transformation leader who brings cross-functional teams together to turn business priorities into better workflows, stronger strategic and business decisions, faster execution, and measurable growth. I also chair a 3,000-member data science &amp; AI community at HP." width="100%">
 </p>
 
 <p align="center">
