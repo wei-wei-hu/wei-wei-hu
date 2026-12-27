@@ -96,7 +96,7 @@
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-2"><img src="./assets/ui-tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="24%"></a>
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-pathway"><img src="./assets/ui-tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="24%"></a>
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-talks"><img src="./assets/ui-tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="24%"></a>
-  <a href="https://github.com/wei-wei-hu/codex-cheatsheet"><img src="./assets/ui-tile-codex-cheat-sheet.png" alt="Codex Cheat Sheet: 20 Codex Commands. A visual guide, organized by how you work" width="24%"></a>
+  <a href="https://github.com/wei-wei-hu/codex-cheatsheet"><img src="./assets/ui-tile-codex-cheat-sheet.png" alt="Codex Cheat Sheet: 20 Codex Commands. A visual guide" width="24%"></a>
 </p>
 
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a>. A star helps other people find them.</sub></p>
