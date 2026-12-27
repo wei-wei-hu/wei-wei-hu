@@ -93,21 +93,13 @@
 <p align="center"><sub><a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub">Open the hub</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">GitHub repository</a></sub></p>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-2"><img src="./assets/ui-tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-pathway"><img src="./assets/ui-tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="32%"></a>
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-talks"><img src="./assets/ui-tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="32%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-2"><img src="./assets/ui-tile-ai-learning-hub.png" alt="AI Learning Hub: Learn AI & Agents. Learn AI and agents from experts at OpenAI and Anthropic" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/pathway/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-pathway"><img src="./assets/ui-tile-ai-learning-hub-pathway.png" alt="AI Learning Hub · Pathway: AI Learning Pathway. Learning tracks built from official OpenAI and Anthropic resources" width="24%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/talks/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub-talks"><img src="./assets/ui-tile-ai-learning-hub-talks.png" alt="AI Learning Hub · Talks: Upcoming AI Talks. AI talks and events worth joining" width="24%"></a>
+  <a href="https://github.com/wei-wei-hu/codex-cheatsheet"><img src="./assets/ui-tile-codex-cheat-sheet.png" alt="Codex Cheat Sheet: 20 Codex Commands. A visual guide, organized by how you work" width="24%"></a>
 </p>
 
 <p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a>. A star helps other people find them.</sub></p>
-</details>
-
-<details open>
-<summary><img src="./assets/ui-area-ai-cheat-sheets.png" alt="AI Cheat Sheets: quick visual guides to keep and share" width="96%"></summary>
-<br>
-
-<p align="center">
-  <a href="https://github.com/wei-wei-hu/codex-cheatsheet"><img src="./assets/ui-tile-codex-cheat-sheet.png" alt="Codex Cheat Sheet: 20 Codex Commands. A visual guide, organized by how you work" width="32%"></a>
-</p>
 </details>
 
 <img src="./assets/ui-strand-03-business-strategic-leadership.png" alt="03 Business & Strategic Leadership: analytics and decision intelligence for executive decisions" width="100%">
