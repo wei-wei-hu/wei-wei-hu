@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/ui-banner-hello-4.png" alt="Weiwei Hu. AI, Analytics &amp; Transformation Leader | Cross-Functional Operations | Driving Business Decisions, Execution &amp; Growth | Author. AI, analytics and transformation leader who brings cross-functional teams together to turn business priorities into better workflows, stronger strategic and business decisions, faster execution, and measurable growth. I also chair a 3,000-member data science &amp; AI community at HP." width="100%">
+  <img src="./assets/ui-banner-exec.png" alt="Weiwei Hu. AI, Analytics &amp; Transformation Leader | Cross-Functional Operations | Driving Business Decisions, Execution &amp; Growth | Author. AI, analytics and transformation leader who brings cross-functional teams together to turn business priorities into better workflows, stronger strategic and business decisions, faster execution, and measurable growth. I also chair a 3,000-member data science &amp; AI community at HP." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/ui-link-linkedin.png" alt="LinkedIn" height="36"></a>
-  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co"><img src="./assets/ui-link-website.png" alt="Website" height="36"></a>
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/ui-link-afterglimpse.png" alt="Afterglimpse newsletter" height="36"></a>
-  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com"><img src="./assets/ui-link-substack.png" alt="Behind the Prompt on Substack" height="36"></a>
-  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub"><img src="./assets/ui-link-ai-hub.png" alt="AI Hub" height="36"></a>
-  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/ui-link-geo-book.png" alt="GEO Book on Amazon" height="36"></a>
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/ui-pill-linkedin.png" alt="LinkedIn" height="36"></a>
+  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co"><img src="./assets/ui-pill-website.png" alt="Website" height="36"></a>
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/ui-pill-afterglimpse.png" alt="Afterglimpse newsletter" height="36"></a>
+  <a href="https://behindprompt.substack.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=behindprompt-substack-com"><img src="./assets/ui-pill-substack.png" alt="Behind the Prompt on Substack" height="36"></a>
+  <a href="https://wei-wei-hu.github.io/ai-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-hub"><img src="./assets/ui-pill-ai-hub.png" alt="AI Hub" height="36"></a>
+  <a href="https://www.amazon.com/dp/B0FX2B9WH4"><img src="./assets/ui-pill-geo-book.png" alt="GEO Book on Amazon" height="36"></a>
 </p>
 
 <p align="center">
@@ -122,9 +122,9 @@
 <img src="./assets/ui-head-connect-3.png" alt="Connect with Me" width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/ui-link-linkedin.png" alt="LinkedIn" height="36"></a>
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/ui-link-afterglimpse.png" alt="Subscribe to Afterglimpse" height="36"></a>
-  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co-2"><img src="./assets/ui-link-website.png" alt="Website" height="36"></a>
+  <a href="https://www.linkedin.com/in/weiweihu/"><img src="./assets/ui-pill-linkedin.png" alt="LinkedIn" height="36"></a>
+  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><img src="./assets/ui-pill-afterglimpse.png" alt="Subscribe to Afterglimpse" height="36"></a>
+  <a href="https://weiweihu.carrd.co/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=weiweihu-carrd-co-2"><img src="./assets/ui-pill-website.png" alt="Website" height="36"></a>
 </p>
 
 <p align="center"><sub><a href="#core-expertise">Back to top</a></sub></p>
