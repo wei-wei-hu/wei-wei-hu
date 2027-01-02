@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ui-banner-hello-4.png" alt="Hi, I'm Weiwei Hu. AI, Analytics &amp; Transformation Leader | Cross-Functional Operations | Driving Better Decisions, Faster Execution &amp; Growth | Author. I'm an AI, analytics and transformation leader who brings cross-functional teams together to turn business priorities into better workflows, stronger strategic and business decisions, faster execution, and measurable growth. I also chair a 3,000-member data science &amp; AI community at HP." width="100%">
+  <img src="./assets/ui-banner-hello-4.png" alt="Weiwei Hu. AI, Analytics &amp; Transformation Leader | Cross-Functional Operations | Driving Business Decisions, Execution &amp; Growth | Author. AI, analytics and transformation leader who brings cross-functional teams together to turn business priorities into better workflows, stronger strategic and business decisions, faster execution, and measurable growth. I also chair a 3,000-member data science &amp; AI community at HP." width="100%">
 </p>
 
 <p align="center">
@@ -12,8 +12,7 @@
 </p>
 
 <p align="center">
-  <b>New here?</b> Start with the free <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook"><b>Everyday AI Playbook</b></a>: 25 prompts, 12 agents and an agent guide you can use today.<br>
-  <sub>Hit <b>Follow</b> next to my name to get new tools and playbooks as I publish them.</sub>
+  <b>New here?</b> Start with the free <a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook"><b>Everyday AI Playbook</b></a>: 25 prompts, 12 agents and an agent guide you can use today.
 </p>
 
 <p align="center">
@@ -37,43 +36,32 @@
 
 <img src="./assets/ui-strand-01-enterprise-ai-expertise.png" alt="01 Enterprise AI Expertise: transformation, agentic workflows and AI economics" width="100%">
 
-<details open>
-<summary><img src="./assets/ui-area-enterprise-ai-transformation.png" alt="Enterprise AI Transformation: from experimentation to operational deployment" width="96%"></summary>
-<br>
+<img src="./assets/ui-area-enterprise-ai-transformation.png" alt="Enterprise AI Transformation: from experimentation to operational deployment" width="96%">
 
 <p align="center">
   <img src="./assets/ui-tile-ai-fluency-self-assessment.png" alt="AI Fluency Self-Assessment: Find where you are and get a personal learning path" width="32%">
   <img src="./assets/ui-tile-ai-use-case-and-agent-factory.png" alt="AI Use Case & Agent Factory: Every use case and agent in one portfolio" width="32%">
 </p>
 <p align="center"><sub>Frameworks I run with teams, not yet published. <a href="https://www.linkedin.com/in/weiweihu/">Ask me about them on LinkedIn</a>.</sub></p>
-</details>
 
-<details open>
-<summary><img src="./assets/ui-area-agentic-ai-workflow-design.png" alt="Agentic AI & Workflow Design: AI and agents inside recurring business processes" width="96%"></summary>
-<br>
+<img src="./assets/ui-area-agentic-ai-workflow-design.png" alt="Agentic AI & Workflow Design: AI and agents inside recurring business processes" width="96%">
 
 <p align="center">
   <a href="https://towardsdatascience.com/how-to-make-ai-work-for-end-to-end-business-processes/"><img src="./assets/ui-tile-ai-end-to-end-business-processes.png" alt="How to Make AI Work for End-to-End Business Processes: Towards Data Science article on simplifying workflows, connecting knowledge and rules, and coordinating AI agents" width="32%"></a>
   <a href="https://towardsdatascience.com/redesign-work-before-you-add-more-ai-agents/"><img src="./assets/ui-tile-redesign-work-before-ai-agents.png" alt="Redesign Work Before You Add More AI Agents: Towards Data Science article on mapping AI value, designing workflows, redefining talent and measuring results" width="32%"></a>
   <a href="https://towardsdatascience.com/not-everything-needs-automation-5-practical-ai-agents-that-deliver-enterprise-value/"><img src="./assets/ui-tile-5-practical-ai-agents.png" alt="Not Everything Needs Automation: 5 Practical AI Agents That Deliver Enterprise Value. Towards Data Science article on what works with AI agents inside enterprise organizations" width="32%"></a>
 </p>
-</details>
 
-<details open>
-<summary><img src="./assets/ui-area-ai-economics.png" alt="AI Economics: technology investment to profitability, productivity and growth" width="96%"></summary>
-<br>
+<img src="./assets/ui-area-ai-economics.png" alt="AI Economics: technology investment to profitability, productivity and growth" width="96%">
 
 <p align="center">
   <a href="https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/"><img src="./assets/ui-tile-ai-kpis-adoption-performance-roi.png" alt="How to Measure AI Adoption, Performance, and ROI With 12 KPIs: Towards Data Science article with baselines, targets and a worked example" width="32%"></a>
   <a href="https://wei-wei-hu.github.io/ai-performance-roi/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-performance-roi-2"><img src="./assets/ui-tile-ai-performance-and-roi.png" alt="AI Performance & ROI: Adoption, performance, and value, with an ROI calculator" width="32%"></a>
 </p>
-</details>
 
 <img src="./assets/ui-strand-02-practical-ai-implementation.png" alt="02 Practical AI Implementation: free tools, playbooks and dashboards you can use today" width="100%">
 
-<details open>
-<summary><img src="./assets/ui-area-everyday-ai-playbook.png" alt="Everyday AI Playbook: three free playbooks, prompts, agents and build" width="96%"></summary>
-<br>
+<img src="./assets/ui-area-everyday-ai-playbook.png" alt="Everyday AI Playbook: three free playbooks, prompts, agents and build" width="96%">
 
 <p align="center"><sub><a href="https://wei-wei-hu.github.io/everyday-ai-playbook/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=everyday-ai-playbook-2">Open the playbook</a> · <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">GitHub repository</a></sub></p>
 
@@ -84,11 +72,8 @@
 </p>
 
 <p align="center"><sub>Found these useful? New playbooks and tools go out first in <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7433145050123026432"><b>Afterglimpse</b>, my LinkedIn newsletter</a>.</sub></p>
-</details>
 
-<details open>
-<summary><img src="./assets/ui-area-ai-learning-hub.png" alt="AI Learning Hub: learn AI and agents from the experts" width="96%"></summary>
-<br>
+<img src="./assets/ui-area-ai-learning-hub.png" alt="AI Learning Hub: learn AI and agents from the experts" width="96%">
 
 <p align="center"><sub><a href="https://wei-wei-hu.github.io/ai-learning-hub/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=ai-learning-hub">Open the hub</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">GitHub repository</a></sub></p>
 
@@ -99,8 +84,7 @@
   <a href="https://github.com/wei-wei-hu/codex-cheatsheet"><img src="./assets/ui-tile-codex-cheat-sheet.png" alt="Codex Cheat Sheet: 20 Codex Commands. A visual guide" width="24%"></a>
 </p>
 
-<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a>. A star helps other people find them.</sub></p>
-</details>
+<p align="center"><sub>Want the code? Browse the repositories: <a href="https://github.com/wei-wei-hu/everyday-ai-playbook">everyday-ai-playbook</a> · <a href="https://github.com/wei-wei-hu/ai-learning-hub">ai-learning-hub</a>.</sub></p>
 
 <img src="./assets/ui-strand-03-business-strategic-leadership.png" alt="03 Business & Strategic Leadership: analytics and decision intelligence for executive decisions" width="100%">
 
@@ -147,4 +131,4 @@
 
 ---
 
-<p align="center"><sub>© 2026 Weiwei Hu. All rights reserved.<br>No part of this profile or its assets may be copied, modified or redistributed without written permission. See <a href="./LICENSE">LICENSE</a>.</sub></p>
+<p align="center"><sub>© 2027 Weiwei Hu. All rights reserved.<br>No part of this profile or its assets may be copied, modified or redistributed without written permission. See <a href="./LICENSE">LICENSE</a>.</sub></p>
